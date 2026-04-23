@@ -37,6 +37,7 @@ $isAdmin = ($currentUser && $currentUser['role'] == 'admin');
         <?php endif; ?>
 
         <!-- just testing for github, dont mind this part po -->
+         <!-- just another test, one more time -->
 
         <table class="user-table">
             <thead>
