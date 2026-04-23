@@ -36,6 +36,8 @@ $isAdmin = ($currentUser && $currentUser['role'] == 'admin');
             <div class="error"><?php echo $_SESSION['error']; unset($_SESSION['error']); ?></div>
         <?php endif; ?>
 
+        <!-- just testing for github, dont mind this part po -->
+
         <table class="user-table">
             <thead>
                 <tr>
